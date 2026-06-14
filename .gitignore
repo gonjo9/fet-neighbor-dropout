@@ -1,0 +1,59 @@
+# fet-neighbor-dropout monorepo
+
+# External clone (not part of this repo)
+FedSim/
+
+# Virtual environments
+FeT/.env/
+FeT/fet_env/
+venv/
+env/
+
+# Data
+FeT/data/
+
+# Execution artifacts
+FeT/cache/
+FeT/log/
+FeT/fig/
+FeT/out/
+FeT/split_log.txt
+FeT/resplit_log.txt
+
+# Generated pipeline files
+FeT/scripts/experiment_queue.json
+FeT/scripts/_count.json
+
+# Local-only assets
+presentation1/
+pictures/
+
+# Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.installed.cfg
+*.egg
+.Python
+build/
+dist/
+wheels/
+
+# Checkpoints
+*.pt
+*.pth
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
