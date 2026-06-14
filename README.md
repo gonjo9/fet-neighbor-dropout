@@ -55,7 +55,7 @@ Smoke test：
 
 ---
 
-## 2. 資料準備（必做）
+## 2. 資料準備
 
 所有資料請放在 **`FeT/data/`** 下。repo 內**沒有**這些檔案。
 
@@ -101,7 +101,7 @@ cd FeT
 | hdb | `hdb_clean.csv`、`school_clean.csv` | `FeT/data/hdb/` |
 | taxi | `bike_201606_clean_sample_2e5.pkl`、`taxi_201606_clean_sample_1e5.pkl` | `FeT/data/nytaxi/` |
 
-#### 方式 A — 從 FedSim repo 複製（建議）
+#### 方式 A — 從 FedSim repo 複製
 
 ```powershell
 # 在 paper/ 同層或 paper/FedSim 已存在時
@@ -116,7 +116,7 @@ Copy-Item FedSim\data\nytaxi\*.pkl     FeT\data\nytaxi\   # 若 FedSim 有提供
 
 若 FedSim 公開 repo **未含** 大型 taxi pkl，改走方式 B。
 
-#### 方式 B — 自行前處理 taxi（較費時）
+#### 方式 B — 自行前處理 taxi
 
 1. 下載 NYC 2016-06 原始 CSV 至 `FeT/data/nytaxi/`：
    - Citibike：`201606-citibike-tripdata.csv`
