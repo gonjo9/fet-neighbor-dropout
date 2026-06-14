@@ -1,3 +1,6 @@
+資工四A 111502529 蔡承恩
+資工四B 111502023 葛亭妤
+
 # fet-neighbor-dropout
 
 在 [Federated Transformer (FeT)](https://github.com/Xtra-Computing/FeT) 上實作並評估 **Neighbor Dropout**（多方 Vertical FL、fuzzy linkage 正規化）。本 repo **不含資料與實驗 log**，clone 後需依下方流程自行準備。
